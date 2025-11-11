@@ -1,0 +1,23 @@
+{
+	"name": "nil",
+	"display_title":true,
+	"title":{
+		"settings":{
+			"separation":0
+		},
+		"widgets":[]
+	},
+	"header":{
+		"settings":{
+			"separation":0
+		},
+		"widgets":[]
+	},
+	"columns":[],
+	"footer":{
+		"settings":{
+			"separation":0
+		},
+		"widgets":[]
+	}
+}

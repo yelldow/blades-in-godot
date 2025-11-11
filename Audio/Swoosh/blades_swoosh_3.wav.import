@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://hreum8w3hbfo"
-path="res://.godot/imported/blades_swoosh_3.wav-95398441eb2dd248da4b28e08388ed7d.sample"
+path="res://.godot/imported/blades_swoosh_3.wav-68dae5ed94d08e92a08fd36bdfd77603.sample"
 
 [deps]
 
-source_file="res://Audio/Swoosh/blades_swoosh_3.wav"
-dest_files=["res://.godot/imported/blades_swoosh_3.wav-95398441eb2dd248da4b28e08388ed7d.sample"]
+source_file="res://audio/Swoosh/blades_swoosh_3.wav"
+dest_files=["res://.godot/imported/blades_swoosh_3.wav-68dae5ed94d08e92a08fd36bdfd77603.sample"]
 
 [params]
 

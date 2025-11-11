@@ -1,0 +1,81 @@
+{
+	"blade_text": "games",
+	"display_title":true,
+	"columns":[
+		{
+			"settings":{
+				"separation":0
+			},
+			"widgets":[
+				{
+					"type":"user_display"
+				},
+				{
+					"type": "multibutton",
+					"settings": {
+						"use_expand":true,
+						"buttons":[
+							{
+								"text":"games",
+								"function":{
+									"name":"null",
+									"arguments":[]
+								},
+								"icon":"null"
+							},
+							{
+								"text":"arcade",
+								"function":{
+									"name":"null",
+									"arguments":[]
+								},
+								"icon":"null"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"settings":{
+				"separation":0
+			},
+			"widgets":[
+				{
+					"type": "image",
+					"settings":{
+						"size_x":64,
+						"size_y":64,
+						"margin_x":32,
+						"margin_y":32,
+						"texture":"$res://textures/icon.svg"
+					}
+				},
+				{
+					"type": "description",
+					"settings": {
+						"size_x":200,
+						"descriptions":[
+							"",
+							"Unlock achievements by\nplaying games!",
+							"View the games you've played\nso far.",
+							"Explore and enjoy a collection\nofsimple, fun games. New\ntitles are always being added\nso checck back often.",
+							"Try game demos! You can\ndownload demos from Xbox\nLive Marketplace.",
+							"Watch game trailers. You can\ndownload trailers from Xbox\nLive Marketplace."
+						]
+					}
+				}
+			]
+		}
+	],
+	"footer":{
+		"settings":{
+			"separation":0
+		},
+		"widgets":[
+			{
+				"type":"disc_button"
+			}
+		]
+	}
+}

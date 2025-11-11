@@ -1,0 +1,15 @@
+{
+	"general":{
+		"spacing":"Vector2"
+	},
+	"blade":{
+		"left_offset":"Vector2",
+		"right_offset":"Vector2"
+	},
+	"menu":{
+		"position":"Vector2",
+		"size":"Vector2",
+		"margin_topleft":"Vector2",
+		"margin_bottomright":"Vector2"
+	}
+}

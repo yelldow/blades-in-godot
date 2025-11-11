@@ -1,0 +1,50 @@
+[gd_scene load_steps=2 format=3 uid="uid://ctk2qa1fywo0l"]
+
+[ext_resource type="Script" uid="uid://kbgguxxv82rm" path="res://core/elements/menu/menu.gd" id="1_j0t7f"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_j0t7f")
+
+[node name="Title" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+alignment = 2
+
+[node name="Main_Container" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Header" type="VBoxContainer" parent="Main_Container"]
+layout_mode = 2
+
+[node name="Columns" type="HBoxContainer" parent="Main_Container"]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Footer" type="VBoxContainer" parent="Main_Container"]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0

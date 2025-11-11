@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dovb7ph76sgsw"
-path="res://.godot/imported/Xbox_360_Logo.png-a6c71a94302b3c17f4317c11b74ae0ab.ctex"
+path="res://.godot/imported/Xbox_360_Logo.png-8161119f452fbcef2e9ce7b8270d95c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Textures/Xbox_360_Logo.png"
-dest_files=["res://.godot/imported/Xbox_360_Logo.png-a6c71a94302b3c17f4317c11b74ae0ab.ctex"]
+source_file="res://textures/Xbox_360_Logo.png"
+dest_files=["res://.godot/imported/Xbox_360_Logo.png-8161119f452fbcef2e9ce7b8270d95c2.ctex"]
 
 [params]
 

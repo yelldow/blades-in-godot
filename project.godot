@@ -13,7 +13,7 @@ config_version=5
 config/name="Blades"
 run/main_scene="uid://c5hqujmus5fpb"
 config/features=PackedStringArray("4.4", "GL Compatibility")
-config/icon="res://Textures/icon.svg"
+config/icon="res://textures/icon.svg"
 
 [display]
 

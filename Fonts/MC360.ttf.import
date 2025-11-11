@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://brofquvnxqhya"
-path="res://.godot/imported/MC360.ttf-64ce4418d47d33b8945acae56351d3f7.fontdata"
+path="res://.godot/imported/MC360.ttf-281498759521453cd5c9c1d9fd97417a.fontdata"
 
 [deps]
 
-source_file="res://Fonts/MC360.ttf"
-dest_files=["res://.godot/imported/MC360.ttf-64ce4418d47d33b8945acae56351d3f7.fontdata"]
+source_file="res://fonts/MC360.ttf"
+dest_files=["res://.godot/imported/MC360.ttf-281498759521453cd5c9c1d9fd97417a.fontdata"]
 
 [params]
 
@@ -22,14 +22,20 @@ msdf_size=48
 allow_system_fallback=true
 force_autohinter=false
 hinting=1
-subpixel_positioning=4
+subpixel_positioning=1
 keep_rounding_remainders=true
-oversampling=0.0
+oversampling=3.0
 Fallbacks=null
 fallbacks=[]
 Compress=null
 compress=true
-preload=[]
+preload=[{
+"chars": [],
+"glyphs": [],
+"name": "New Configuration",
+"size": Vector2i(16, 0),
+&"variation_embolden": 0.0
+}]
 language_support={}
 script_support={}
 opentype_features={}

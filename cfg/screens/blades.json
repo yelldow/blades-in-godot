@@ -1,0 +1,17 @@
+{
+	"general": {
+		"spacing": [40,10]
+	},
+	"menu": {
+		"position": [45,60],
+		"size": [850,490],
+		"margin_topleft": [68,0],
+		"margin_bottomright": [0,0]
+	},
+	"blade":{
+		"selected_alpha": 1.0,
+		"deselected_alpha": 1.0,
+		"selected_z_base": 100,
+		"deselected_z_base": 100
+	}
+}
